@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.board-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(216, 250, 255);
+    align-content: center;
+    justify-content: center;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+    width: 500px;
+    height: 500px;
+    background-color: rgb(255, 255, 255);
+    align-self: center;
+    border-radius: 10px;
+}

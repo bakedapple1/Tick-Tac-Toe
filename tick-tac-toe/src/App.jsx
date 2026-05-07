@@ -1,12 +1,14 @@
 import { useState } from 'react'
 import './App.css'
+import Board from './components/board.jsx'
 
 function App() {
 
-  return (
-    <>
-    </>
-  )
+	return (
+		<>
+			<Board />
+		</>
+	)
 }
 
 export default App
